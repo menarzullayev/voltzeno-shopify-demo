@@ -1,0 +1,990 @@
+[
+ {
+  "handle": "volt-cube-65w",
+  "title": "Volt Cube 65W",
+  "type": "Charger",
+  "price": 44.0,
+  "available": true,
+  "description": "A pocket-size 65W GaN charger with two USB-C ports and one USB-A port. Powers a USB-C laptop, a phone and earbuds at the same time. US prongs.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "65 W",
+   "Ports": "2x USB-C, 1x USB-A",
+   "Weight": "112 g",
+   "Plug": "US, fixed"
+  },
+  "inBox": [
+   "Charger",
+   "Quick start card"
+  ]
+ },
+ {
+  "handle": "flux-pad-3-in-1",
+  "title": "Flux Pad 3-in-1",
+  "type": "Charger",
+  "price": 59.0,
+  "available": true,
+  "description": "Magnetic wireless charging stand for a phone, a watch and earbuds. Weighted base keeps it steady on a desk or nightstand.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Apple Watch",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "15 W",
+   "Ports": "1x USB-C input",
+   "Weight": "290 g",
+   "Type": "Magnetic wireless"
+  },
+  "inBox": [
+   "Charging stand",
+   "USB-C cable 1 m",
+   "Quick start card"
+  ]
+ },
+ {
+  "handle": "volt-mini-30w",
+  "title": "Volt Mini 30W",
+  "type": "Charger",
+  "price": 24.0,
+  "available": true,
+  "description": "A single-port 30W USB-C charger small enough for a coin pocket. US prongs.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "30 W",
+   "Ports": "1x USB-C",
+   "Weight": "48 g",
+   "Plug": "US, folding"
+  },
+  "inBox": [
+   "Charger"
+  ]
+ },
+ {
+  "handle": "volt-duo-45w",
+  "title": "Volt Duo 45W",
+  "type": "Charger",
+  "price": 34.0,
+  "available": true,
+  "description": "Two USB-C ports and 45W total power for a phone and a tablet at once.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "45 W",
+   "Ports": "2x USB-C",
+   "Weight": "76 g",
+   "Plug": "US, folding"
+  },
+  "inBox": [
+   "Charger",
+   "Quick start card"
+  ]
+ },
+ {
+  "handle": "volt-tower-100w",
+  "title": "Volt Tower 100W",
+  "type": "Charger",
+  "price": 69.0,
+  "available": true,
+  "description": "A four-port 100W desk charger with a detachable power cord.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "100 W",
+   "Ports": "3x USB-C, 1x USB-A",
+   "Weight": "310 g",
+   "Plug": "US cord, 1.5 m"
+  },
+  "inBox": [
+   "Charger",
+   "Power cord 1.5 m",
+   "Quick start card"
+  ]
+ },
+ {
+  "handle": "volt-flat-35w",
+  "title": "Volt Flat 35W",
+  "type": "Charger",
+  "price": 29.0,
+  "available": true,
+  "description": "A slim 35W charger that fits behind furniture, with one USB-C and one USB-A port.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "35 W",
+   "Ports": "1x USB-C, 1x USB-A",
+   "Weight": "88 g",
+   "Plug": "US, flat"
+  },
+  "inBox": [
+   "Charger"
+  ]
+ },
+ {
+  "handle": "halo-puck-15w",
+  "title": "Halo Puck 15W",
+  "type": "Charger",
+  "price": 22.0,
+  "available": true,
+  "description": "A magnetic wireless charging puck with a 1.5 m built-in cable.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "15 W",
+   "Ports": "Built-in USB-C cable",
+   "Length": "1.5 m",
+   "Type": "Magnetic wireless"
+  },
+  "inBox": [
+   "Magnetic puck"
+  ]
+ },
+ {
+  "handle": "duo-pad-wireless",
+  "title": "Duo Pad Wireless",
+  "type": "Charger",
+  "price": 39.0,
+  "available": true,
+  "description": "A flat two-spot wireless pad for a phone and earbuds.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "15 W",
+   "Ports": "1x USB-C input",
+   "Weight": "180 g",
+   "Type": "Wireless (Qi)"
+  },
+  "inBox": [
+   "Charging pad",
+   "USB-C cable 1 m"
+  ]
+ },
+ {
+  "handle": "road-volt-car-48w",
+  "title": "Road Volt Car 48W",
+  "type": "Charger",
+  "price": 21.0,
+  "available": true,
+  "description": "A car charger with one USB-C and one USB-A port for the 12V socket.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "48 W",
+   "Ports": "1x USB-C, 1x USB-A",
+   "Weight": "34 g",
+   "Plug": "Car 12-24 V"
+  },
+  "inBox": [
+   "Car charger"
+  ]
+ },
+ {
+  "handle": "nomad-travel-65w",
+  "title": "Nomad Travel 65W",
+  "type": "Charger",
+  "price": 54.0,
+  "available": true,
+  "description": "A 65W travel charger with swappable US, EU and UK plugs.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "65 W",
+   "Ports": "2x USB-C, 1x USB-A",
+   "Weight": "158 g",
+   "Plug": "US, EU, UK"
+  },
+  "inBox": [
+   "Charger",
+   "US, EU and UK plug heads",
+   "Travel pouch"
+  ]
+ },
+ {
+  "handle": "loop-240w-cable",
+  "title": "Loop 240W Cable",
+  "type": "Cable",
+  "price": 18.0,
+  "available": true,
+  "description": "Braided USB-C to USB-C cable, 2 m, rated for up to 240W charging.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Max output": "240 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "2 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable",
+   "Cable strap"
+  ]
+ },
+ {
+  "handle": "loop-short-cable",
+  "title": "Loop Short 0.3 m",
+  "type": "Cable",
+  "price": 11.0,
+  "available": true,
+  "description": "A 30 cm braided USB-C cable for power banks.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "60 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "0.3 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "loop-1m-100w",
+  "title": "Loop 100W 1 m",
+  "type": "Cable",
+  "price": 14.0,
+  "available": true,
+  "description": "Everyday 1 m braided USB-C cable rated for 100W.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "100 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "1 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable",
+   "Cable strap"
+  ]
+ },
+ {
+  "handle": "loop-3m-100w",
+  "title": "Loop 100W 3 m",
+  "type": "Cable",
+  "price": 22.0,
+  "available": true,
+  "description": "A 3 m braided USB-C cable that reaches the sofa.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "100 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "3 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable",
+   "Cable strap"
+  ]
+ },
+ {
+  "handle": "bolt-lightning-cable",
+  "title": "Bolt Lightning 1 m",
+  "type": "Cable",
+  "price": 17.0,
+  "available": true,
+  "description": "USB-C to Lightning cable for older iPhones.",
+  "worksWith": [
+   "iPhone 12-14"
+  ],
+  "specs": {
+   "Max output": "27 W",
+   "Ends": "USB-C to Lightning",
+   "Length": "1 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "arc-usb-a-cable",
+  "title": "Arc USB-A to C 1 m",
+  "type": "Cable",
+  "price": 10.0,
+  "available": true,
+  "description": "A braided USB-A to USB-C cable for car ports and older chargers.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "18 W",
+   "Ends": "USB-A to USB-C",
+   "Length": "1 m",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "loop-data-40g",
+  "title": "Loop Data 40G",
+  "type": "Cable",
+  "price": 36.0,
+  "available": true,
+  "description": "A short USB4 cable for fast drives and external displays.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Max output": "240 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "0.8 m",
+   "Data": "40 Gbps"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "tri-tip-cable",
+  "title": "Tri Tip 3-in-1",
+  "type": "Cable",
+  "price": 19.0,
+  "available": true,
+  "description": "One USB-C input, three tips: USB-C, Lightning and Micro-USB.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Max output": "60 W (USB-C tip)",
+   "Ends": "USB-C to USB-C, Lightning, Micro-USB",
+   "Length": "1.2 m",
+   "Data": "Charge only"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "coil-car-cable",
+  "title": "Coil Car Cable",
+  "type": "Cable",
+  "price": 16.0,
+  "available": true,
+  "description": "A coiled USB-C cable that stretches to 1.5 m and snaps back.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Max output": "60 W",
+   "Ends": "USB-C to USB-C",
+   "Length": "0.4-1.5 m coiled",
+   "Data": "480 Mbps"
+  },
+  "inBox": [
+   "Cable"
+  ]
+ },
+ {
+  "handle": "watch-snap-cable",
+  "title": "Watch Snap Cable",
+  "type": "Cable",
+  "price": 20.0,
+  "available": false,
+  "description": "A magnetic USB-C charging cable for Apple Watch.",
+  "worksWith": [
+   "Apple Watch"
+  ],
+  "specs": {
+   "Max output": "5 W",
+   "Ends": "USB-C to magnetic watch puck",
+   "Length": "1 m",
+   "Data": "Charge only"
+  },
+  "inBox": [
+   "Watch cable"
+  ]
+ },
+ {
+  "handle": "stratum-10k",
+  "title": "Stratum 10K",
+  "type": "Power bank",
+  "price": 39.0,
+  "available": true,
+  "description": "Slim 10000 mAh power bank with 30W output, one USB-C and one USB-A port and a four-dot charge indicator.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "10,000 mAh",
+   "Max output": "30 W",
+   "Ports": "1x USB-C, 1x USB-A",
+   "Weight": "198 g"
+  },
+  "inBox": [
+   "Power bank",
+   "USB-C cable 0.3 m"
+  ]
+ },
+ {
+  "handle": "stratum-5k-mini",
+  "title": "Stratum 5K Mini",
+  "type": "Power bank",
+  "price": 27.0,
+  "available": true,
+  "description": "A 5000 mAh lipstick-size power bank with a folding USB-C plug.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "5,000 mAh",
+   "Max output": "20 W",
+   "Ports": "Built-in USB-C plug, 1x USB-C",
+   "Weight": "104 g"
+  },
+  "inBox": [
+   "Power bank"
+  ]
+ },
+ {
+  "handle": "stratum-20k",
+  "title": "Stratum 20K",
+  "type": "Power bank",
+  "price": 59.0,
+  "available": true,
+  "description": "A 20000 mAh power bank with 65W output that can charge a thin laptop.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "20,000 mAh",
+   "Max output": "65 W",
+   "Ports": "2x USB-C, 1x USB-A",
+   "Weight": "352 g"
+  },
+  "inBox": [
+   "Power bank",
+   "USB-C cable 1 m",
+   "Pouch"
+  ]
+ },
+ {
+  "handle": "mag-slab-5k",
+  "title": "Mag Slab 5K",
+  "type": "Power bank",
+  "price": 36.0,
+  "available": true,
+  "description": "A 5000 mAh magnetic battery that snaps to the back of a phone.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "5,000 mAh",
+   "Max output": "15 W wireless, 20 W USB-C",
+   "Ports": "1x USB-C",
+   "Weight": "128 g"
+  },
+  "inBox": [
+   "Magnetic battery",
+   "USB-C cable 0.3 m"
+  ]
+ },
+ {
+  "handle": "mag-slab-10k",
+  "title": "Mag Slab 10K Stand",
+  "type": "Power bank",
+  "price": 49.0,
+  "available": true,
+  "description": "A magnetic 10000 mAh battery with a fold-out kickstand.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "10,000 mAh",
+   "Max output": "15 W wireless, 30 W USB-C",
+   "Ports": "1x USB-C",
+   "Weight": "215 g"
+  },
+  "inBox": [
+   "Magnetic battery",
+   "USB-C cable 0.3 m"
+  ]
+ },
+ {
+  "handle": "camp-30k",
+  "title": "Camp 30K",
+  "type": "Power bank",
+  "price": 79.0,
+  "available": true,
+  "description": "A 30000 mAh rugged power bank with a lanyard hole and lamp.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "30,000 mAh",
+   "Max output": "100 W",
+   "Ports": "2x USB-C, 2x USB-A",
+   "Weight": "540 g"
+  },
+  "inBox": [
+   "Power bank",
+   "USB-C cable 1 m"
+  ]
+ },
+ {
+  "handle": "pocket-link-10k",
+  "title": "Pocket Link 10K",
+  "type": "Power bank",
+  "price": 44.0,
+  "available": true,
+  "description": "A 10000 mAh power bank with its own built-in USB-C cable.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)",
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Capacity": "10,000 mAh",
+   "Max output": "30 W",
+   "Ports": "Built-in USB-C cable, 1x USB-C",
+   "Weight": "212 g"
+  },
+  "inBox": [
+   "Power bank"
+  ]
+ },
+ {
+  "handle": "watch-cell-3k",
+  "title": "Watch Cell 3K",
+  "type": "Power bank",
+  "price": 31.0,
+  "available": true,
+  "description": "A keychain battery that charges a watch magnetically.",
+  "worksWith": [
+   "Apple Watch"
+  ],
+  "specs": {
+   "Capacity": "3,000 mAh",
+   "Max output": "5 W",
+   "Ports": "1x USB-C input",
+   "Weight": "70 g"
+  },
+  "inBox": [
+   "Watch battery",
+   "Key loop"
+  ]
+ },
+ {
+  "handle": "port-eight-hub",
+  "title": "Port Eight Hub",
+  "type": "Hub",
+  "price": 69.0,
+  "available": true,
+  "description": "8-in-1 USB-C hub with HDMI, two USB-A, USB-C, SD, microSD and ethernet ports.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Ports": "8: HDMI, 2x USB-A, USB-C, SD, microSD, ethernet",
+   "Video": "4K 60 Hz",
+   "Pass-through": "100 W",
+   "Weight": "120 g"
+  },
+  "inBox": [
+   "Hub",
+   "Pouch"
+  ]
+ },
+ {
+  "handle": "port-four-hub",
+  "title": "Port Four Hub",
+  "type": "Hub",
+  "price": 29.0,
+  "available": true,
+  "description": "A light 4-port hub that adds USB-A and USB-C to a thin laptop.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Ports": "4: 3x USB-A, 1x USB-C",
+   "Video": "None",
+   "Pass-through": "None",
+   "Weight": "46 g"
+  },
+  "inBox": [
+   "Hub"
+  ]
+ },
+ {
+  "handle": "port-six-hub",
+  "title": "Port Six Hub",
+  "type": "Hub",
+  "price": 45.0,
+  "available": true,
+  "description": "6-in-1 hub with HDMI, card readers and 100W pass-through.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Ports": "6: HDMI, 2x USB-A, USB-C, SD, microSD",
+   "Video": "4K 30 Hz",
+   "Pass-through": "100 W",
+   "Weight": "82 g"
+  },
+  "inBox": [
+   "Hub"
+  ]
+ },
+ {
+  "handle": "dock-twelve",
+  "title": "Dock Twelve",
+  "type": "Hub",
+  "price": 139.0,
+  "available": true,
+  "description": "A 12-port desktop dock with two HDMI outputs and a power supply.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)"
+  ],
+  "specs": {
+   "Ports": "12: 2x HDMI, 3x USB-A, 2x USB-C, SD, microSD, ethernet, audio, power",
+   "Video": "Dual 4K 60 Hz (macOS shows one extra screen)",
+   "Pass-through": "96 W",
+   "Weight": "410 g"
+  },
+  "inBox": [
+   "Dock",
+   "Power supply",
+   "USB-C cable 1 m"
+  ]
+ },
+ {
+  "handle": "clip-hub-monitor",
+  "title": "Clip Hub",
+  "type": "Hub",
+  "price": 52.0,
+  "available": true,
+  "description": "A hub that clamps to a monitor or desk edge and brings ports forward.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)"
+  ],
+  "specs": {
+   "Ports": "7: 3x USB-A, 2x USB-C, SD, audio",
+   "Video": "None",
+   "Pass-through": "60 W",
+   "Weight": "175 g"
+  },
+  "inBox": [
+   "Hub",
+   "USB-C cable 1 m"
+  ]
+ },
+ {
+  "handle": "phone-hub-nano",
+  "title": "Nano Hub for Phone",
+  "type": "Hub",
+  "price": 26.0,
+  "available": true,
+  "description": "A tiny USB-C adapter with a card reader and 3.5 mm audio.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Ports": "3: SD, microSD, audio",
+   "Video": "None",
+   "Pass-through": "None",
+   "Weight": "18 g"
+  },
+  "inBox": [
+   "Adapter"
+  ]
+ },
+ {
+  "handle": "grip-mag-mount",
+  "title": "Grip Mag Mount",
+  "type": "Mount",
+  "price": 29.0,
+  "available": true,
+  "description": "Magnetic car phone mount with a ball joint and an air-vent clip.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14"
+  ],
+  "specs": {
+   "Mounting": "Air vent clip",
+   "Hold": "Magnetic",
+   "Weight": "62 g"
+  },
+  "inBox": [
+   "Mount",
+   "Metal ring"
+  ]
+ },
+ {
+  "handle": "shell-buds-case",
+  "title": "Shell Buds Case",
+  "type": "Case",
+  "price": 16.0,
+  "available": false,
+  "description": "Protective silicone case for earbuds with a lanyard loop.",
+  "worksWith": [
+   "Wireless earbuds (USB-C or Qi)"
+  ],
+  "specs": {
+   "Material": "Silicone",
+   "Extras": "Lanyard loop",
+   "Weight": "24 g"
+  },
+  "inBox": [
+   "Case",
+   "Wrist strap"
+  ]
+ },
+ {
+  "handle": "rise-stand",
+  "title": "Rise Stand",
+  "type": "Mount",
+  "price": 34.0,
+  "available": true,
+  "description": "Foldable aluminium stand for a phone or tablet.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Mounting": "Desk",
+   "Hold": "Silicone lip",
+   "Weight": "190 g"
+  },
+  "inBox": [
+   "Stand"
+  ]
+ },
+ {
+  "handle": "dash-grip-mount",
+  "title": "Dash Grip Mount",
+  "type": "Mount",
+  "price": 27.0,
+  "available": true,
+  "description": "A suction dashboard mount with spring arms for any phone.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)"
+  ],
+  "specs": {
+   "Mounting": "Dashboard or windshield",
+   "Hold": "Spring arms",
+   "Weight": "148 g"
+  },
+  "inBox": [
+   "Mount",
+   "Dashboard disc"
+  ]
+ },
+ {
+  "handle": "bike-lock-mount",
+  "title": "Handlebar Lock Mount",
+  "type": "Mount",
+  "price": 32.0,
+  "available": true,
+  "description": "A locking phone mount for bicycle handlebars.",
+  "worksWith": [
+   "iPhone 15 or newer",
+   "iPhone 12-14",
+   "Android phone (USB-C)"
+  ],
+  "specs": {
+   "Mounting": "Handlebar 22-32 mm",
+   "Hold": "Corner lock",
+   "Weight": "96 g"
+  },
+  "inBox": [
+   "Mount",
+   "Spacers",
+   "Safety band"
+  ]
+ },
+ {
+  "handle": "laptop-lift-stand",
+  "title": "Laptop Lift Stand",
+  "type": "Mount",
+  "price": 42.0,
+  "available": true,
+  "description": "A folding aluminium laptop stand with six heights.",
+  "worksWith": [
+   "MacBook",
+   "Windows laptop (USB-C)",
+   "iPad or tablet (USB-C)"
+  ],
+  "specs": {
+   "Mounting": "Desk",
+   "Hold": "Silicone pads",
+   "Weight": "265 g"
+  },
+  "inBox": [
+   "Stand",
+   "Pouch"
+  ]
+ },
+ {
+  "handle": "clear-snap-case",
+  "title": "Clear Snap Case",
+  "type": "Case",
+  "price": 19.0,
+  "available": true,
+  "description": "A clear magnetic case for iPhone 15 and newer.",
+  "worksWith": [
+   "iPhone 15 or newer"
+  ],
+  "specs": {
+   "Material": "Polycarbonate and TPU",
+   "Extras": "Magnetic ring",
+   "Weight": "32 g"
+  },
+  "inBox": [
+   "Case"
+  ]
+ },
+ {
+  "handle": "tech-pouch",
+  "title": "Tech Pouch",
+  "type": "Case",
+  "price": 28.0,
+  "available": true,
+  "description": "A zip organiser for chargers, cables and a power bank.",
+  "worksWith": [],
+  "specs": {
+   "Material": "Recycled nylon",
+   "Extras": "Elastic loops, mesh pocket",
+   "Weight": "135 g"
+  },
+  "inBox": [
+   "Pouch"
+  ]
+ },
+ {
+  "handle": "cable-dock-weights",
+  "title": "Cable Anchor Set",
+  "type": "Case",
+  "price": 12.0,
+  "available": true,
+  "description": "Three weighted anchors that stop cables sliding off the desk.",
+  "worksWith": [],
+  "specs": {
+   "Material": "Steel and silicone",
+   "Extras": "Set of 3",
+   "Weight": "3x 40 g"
+  },
+  "inBox": [
+   "3 anchors"
+  ]
+ }
+]

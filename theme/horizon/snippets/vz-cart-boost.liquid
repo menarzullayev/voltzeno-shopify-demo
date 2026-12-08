@@ -1,0 +1,45 @@
+{%- comment -%} Free-shipping progress and two add-ons, re-rendered with the cart section. {%- endcomment -%}
+{%- unless cart.empty? -%}
+  <div class="vz-boost">
+    {%- if localization.country.iso_code == 'US' -%}
+      {%- assign threshold = 5000 -%}
+      {%- assign left = threshold | minus: cart.total_price -%}
+      <p class="vz-boost__text">
+        {%- if left > 0 -%}
+          Add <strong>{{ left | money }}</strong> more for free US shipping.
+        {%- else -%}
+          <strong>Free US standard shipping</strong> unlocked.
+        {%- endif -%}
+      </p>
+      <progress class="vz-boost__bar" max="{{ threshold }}" value="{{ cart.total_price | at_most: threshold }}" aria-label="Progress to free shipping"></progress>
+    {%- endif -%}
+
+    {%- assign taken = '|' -%}
+    {%- for line in cart.items -%}
+      {%- assign taken = taken | append: line.product.handle | append: '|' -%}
+    {%- endfor -%}
+    {%- assign offered = 0 -%}
+    {%- capture offers -%}
+      {%- for line in cart.items -%}
+        {%- for extra in line.product.metafields.voltzeno.cross_sell.value -%}
+          {%- assign key = '|' | append: extra.handle | append: '|' -%}
+          {%- if offered < 2 and extra.available -%}
+            {%- unless taken contains key -%}
+              <li class="vz-offer">
+                <a href="{{ extra.url }}">{{ extra.title | escape }}</a>
+                <span>{{ extra.price | money }}</span>
+                <button type="button" class="button button-secondary" data-vz-add="{{ extra.selected_or_first_available_variant.id }}" aria-label="Add {{ extra.title | escape }} to cart">Add</button>
+              </li>
+              {%- assign offered = offered | plus: 1 -%}
+              {%- assign taken = taken | append: extra.handle | append: '|' -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endfor -%}
+    {%- endcapture -%}
+    {%- if offered > 0 -%}
+      <p class="vz-boost__text"><strong>Goes well with your cart</strong></p>
+      <ul class="vz-offers">{{ offers }}</ul>
+    {%- endif -%}
+  </div>
+{%- endunless -%}

@@ -1,0 +1,29 @@
+<div class="vz-wrap vz-block">
+  <h2>{{ section.settings.heading | escape }}</h2>
+  <ul class="vz-grid">
+    {%- for collection in section.settings.collections -%}
+      {%- assign image = collection.image | default: collection.products.first.featured_image -%}
+      <li>
+        <a class="vz-tile" href="{{ collection.url }}">
+          <span class="vz-media">
+            {%- if image -%}
+              {{ image | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 22vw, 45vw', widths: '200, 350, 500, 700', alt: '' }}
+            {%- endif -%}
+          </span>
+          <span class="vz-tile__name">{{ collection.title | escape }} &rarr;</span>
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Voltzeno categories",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop by category" },
+    { "type": "collection_list", "id": "collections", "label": "Collections", "limit": 4 }
+  ],
+  "presets": [{ "name": "Voltzeno categories" }]
+}
+{% endschema %}

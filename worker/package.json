@@ -1,0 +1,16 @@
+{
+  "name": "voltzeno-finder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/finder.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  }
+}

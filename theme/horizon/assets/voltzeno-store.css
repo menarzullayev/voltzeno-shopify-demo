@@ -1,0 +1,77 @@
+/* Voltzeno store features. Colours come from the tokens in voltzeno.css. */
+.vz-link { color: var(--vz-link); text-decoration: underline; }
+.vz-info h2 { font-size: 1.375rem; margin-block: 32px 12px; }
+.vz-benefits { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); list-style: none; margin: 0; padding: 0; }
+.vz-benefits li { display: flex; gap: 12px; align-items: center; padding: 16px; border-radius: var(--vz-radius-lg); background: var(--vz-surface); }
+.vz-icon { flex-shrink: 0; }
+.vz-columns { display: grid; gap: 24px; }
+@media (min-width: 990px) { .vz-columns { grid-template-columns: 1fr 1fr; gap: 48px; } }
+.vz-table { width: 100%; border-collapse: collapse; }
+.vz-table th, .vz-table td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--vz-border); text-align: left; vertical-align: top; }
+.vz-table th[scope="row"] { color: var(--vz-text-muted); font-weight: 500; }
+.vz-select { width: 100%; min-height: 48px; padding: 0 16px; border-radius: var(--vz-radius-md); border: 1px solid var(--vz-border-strong); background: var(--vz-surface-raised); color: var(--vz-text); font: inherit; }
+.vz-check__result { min-height: 1.5em; font-weight: 600; }
+.vz-check__result--yes { color: var(--vz-success); }
+.vz-check__result--no { color: var(--vz-danger); }
+.vz-accordion details { border-bottom: 1px solid var(--vz-border); }
+.vz-accordion summary { display: flex; justify-content: space-between; align-items: center; min-height: 56px; font-weight: 600; cursor: pointer; list-style: none; }
+.vz-accordion summary::after { content: '+'; font-size: 1.25rem; }
+.vz-accordion details[open] summary::after { content: '−'; }
+.vz-accordion dt { font-weight: 600; margin-top: 8px; }
+.vz-accordion dd { margin: 4px 0 12px; }
+.vz-reviews { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); list-style: none; margin: 0; padding: 0; }
+.vz-review { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 16px; border-radius: var(--vz-radius-lg); border: 1px solid var(--vz-border); }
+.vz-review p { margin: 0; }
+.vz-badge.vz-badge--inline { position: static; background: var(--vz-surface); }
+
+/* ---- Cart boosters ---- */
+.vz-boost { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+.vz-boost__text { margin: 0; font-size: 14px; }
+.vz-boost__bar { width: 100%; height: 8px; border: 0; border-radius: 999px; overflow: hidden; background: var(--vz-surface); appearance: none; }
+.vz-boost__bar::-webkit-progress-bar { background: var(--vz-surface); }
+.vz-boost__bar::-webkit-progress-value { background: var(--vz-success); }
+.vz-boost__bar::-moz-progress-bar { background: var(--vz-success); }
+.vz-offers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.vz-offer { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; font-size: 14px; }
+.vz-offer a { color: var(--vz-text); }
+.vz-offer .button { min-height: 36px; padding: 0 16px; }
+
+/* ---- Kit builder ---- */
+.vz-step { border: 0; margin: 0 0 32px; padding: 0; min-width: 0; }
+.vz-step legend { font-size: 1.25rem; font-weight: 600; margin-bottom: 12px; }
+.vz-options { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.vz-option { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 8px; border-radius: var(--vz-radius-lg); border: 2px solid var(--vz-border); cursor: pointer; }
+.vz-option input { position: absolute; top: 16px; right: 16px; z-index: 1; width: 22px; height: 22px; accent-color: #2B4FD8; }
+.vz-option:has(input:checked) { border-color: var(--vz-focus); }
+.vz-option:has(input:focus-visible) { outline: 3px solid var(--vz-focus); outline-offset: 2px; }
+.vz-summary { position: sticky; bottom: 88px; z-index: 5; padding: 16px; border-radius: var(--vz-radius-lg); }
+.vz-summary ul { margin: 0 0 8px; padding-left: 20px; }
+.vz-summary__total { font-weight: 600; }
+.vz-summary .button { min-height: 48px; }
+.vz-summary .button:disabled { opacity: .45; cursor: not-allowed; }
+
+/* ---- Compare ---- */
+.vz-compare__pickers { display: grid; gap: 12px; margin-block: 16px 24px; }
+@media (min-width: 750px) { .vz-compare__pickers { grid-template-columns: repeat(3, 1fr); } }
+.vz-scroll { overflow-x: auto; }
+.vz-compare__table { min-width: 560px; table-layout: fixed; }
+.vz-compare__table img { display: block; width: 120px; height: 120px; object-fit: cover; border-radius: var(--vz-radius-md); margin-bottom: 8px; }
+.vz-compare__table a { color: var(--vz-text); }
+
+/* Horizon's tax note is near-invisible on the dark drawer. */
+.cart-totals__tax-note, .cart-totals__tax-note * { color: var(--vz-text-muted) !important; }
+.vz-boost { align-self: stretch; width: 100%; grid-column: 1 / -1; }
+
+/* Collection card titles kept the light-theme colour on the dark background. */
+.collection-card :is(p, h2, h3, h4, span, div), .collection-card__content { color: var(--vz-text) !important; }
+
+/* Keep the chat button clear of the sticky Add to cart bar. */
+body:has(.sticky-add-to-cart__bar[data-stuck="true"]) .volt-ai__launcher { bottom: 112px; }
+
+/* Slideshow dots need a 24px touch target (WCAG 2.2). */
+slideshow-controls .slideshow-controls__dots .slideshow-control { min-width: 24px; min-height: 24px; }
+
+/* Desktop: the side cart is not modal, so keep the chat beside it instead of on top of it. */
+@media (min-width: 900px) {
+  body:has(#cart-drawer dialog[open]:not(:modal)) :is(.volt-ai__panel, .volt-ai__launcher) { right: 496px; }
+}

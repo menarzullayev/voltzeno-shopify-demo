@@ -1,0 +1,13 @@
+{
+  "name": "voltzeno-finder",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // MODEL is the A/B switch: claude-haiku-5-5 or claude-sonnet-5-5. ANTHROPIC_API_KEY is a secret, never here.
+  // DAILY_LIMIT caps model calls per UTC day for everyone together.
+  // STOREFRONT_TOKEN (public, from the Headless channel) switches the catalog to live store data; without it catalog.json is used.
+  "vars": { "MODEL": "claude-haiku-5-5", "ALLOWED_ORIGIN": "https://voltzeno-demo.myshopify.com", "DAILY_LIMIT": "1000" },
+  "ratelimits": [{ "name": "RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } }],
+  "durable_objects": { "bindings": [{ "name": "METER", "class_name": "Meter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Meter"] }],
+  "observability": { "enabled": true }
+}

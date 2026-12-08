@@ -1,0 +1,37 @@
+{%- comment -%}
+  Shopify's own recommendations stay empty on a store with no order history, so this lists
+  products from the same collection, then fills from the whole catalog.
+{%- endcomment -%}
+<div class="vz-wrap vz-block">
+  <h2>{{ section.settings.heading | escape }}</h2>
+  <ul class="vz-grid">
+    {%- assign shown = 0 -%}
+    {%- assign used = '|' | append: product.handle | append: '|' -%}
+    {%- for other in product.collections.first.products -%}
+      {%- assign key = '|' | append: other.handle | append: '|' -%}
+      {%- if shown < 4 and other.available and used contains key -%}{%- elsif shown < 4 and other.available -%}
+        <li>{% render 'vz-tile', product: other %}</li>
+        {%- assign shown = shown | plus: 1 -%}
+        {%- assign used = used | append: other.handle | append: '|' -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if shown < 4 -%}
+      {%- for other in collections.all.products -%}
+        {%- assign key = '|' | append: other.handle | append: '|' -%}
+        {%- if shown < 4 and other.available -%}
+          {%- unless used contains key -%}
+            <li>{% render 'vz-tile', product: other %}</li>
+            {%- assign shown = shown | plus: 1 -%}
+          {%- endunless -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Voltzeno related",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "You may also like" }]
+}
+{% endschema %}

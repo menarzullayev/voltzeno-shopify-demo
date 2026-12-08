@@ -1,0 +1,271 @@
+/* Voltzeno Liquid Glass. Loaded last; colours come from the tokens in voltzeno.css. */
+:root {
+  --lg-fill: linear-gradient(150deg, rgb(255 255 255 / 78%), rgb(255 255 255 / 52%));
+  --lg-fill-strong: rgb(255 255 255 / 86%);
+  --lg-edge: rgb(255 255 255 / 90%);
+  --lg-line: rgb(11 13 18 / 10%);
+  --lg-shadow: 0 18px 50px rgb(24 36 84 / 14%);
+  --lg-blur: blur(18px) saturate(160%);
+  --lg-a: rgb(91 124 255 / 30%);
+  --lg-b: rgb(176 235 43 / 30%);
+  --lg-c: rgb(120 220 255 / 34%);
+  --lg-page: #eef1f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-vz-theme="light"]) {
+    --lg-fill: linear-gradient(150deg, rgb(255 255 255 / 11%), rgb(255 255 255 / 3%));
+    --lg-fill-strong: rgb(22 26 36 / 86%);
+    --lg-edge: rgb(255 255 255 / 20%);
+    --lg-line: rgb(255 255 255 / 9%);
+    --lg-shadow: 0 24px 60px rgb(0 0 0 / 45%);
+    --lg-a: rgb(66 92 220 / 38%);
+    --lg-b: rgb(126 178 28 / 24%);
+    --lg-c: rgb(30 150 200 / 22%);
+    --lg-page: #07090f;
+  }
+}
+
+/* ---- Aurora behind everything ---- */
+html { background-color: var(--lg-page) !important; }
+body { background: transparent !important; }
+body::before {
+  content: ''; position: fixed; inset: -20vmax; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(40vmax 34vmax at 78% 18%, var(--lg-a), transparent 70%),
+    radial-gradient(36vmax 32vmax at 14% 72%, var(--lg-b), transparent 70%),
+    radial-gradient(34vmax 30vmax at 55% 95%, var(--lg-c), transparent 70%);
+  animation: lg-drift 26s ease-in-out infinite alternate;
+}
+@keyframes lg-drift { to { transform: translate3d(4vmax, -3vmax, 0) scale(1.08); } }
+.page-wrapper, .section-background, .shopify-section-group-footer-group, .shopify-section-group-footer-group .section, main .section { background: transparent !important; }
+
+/* ---- Type ---- */
+h1, h2, h3, .vz-tile__name, .vz-price, .vz-logo__word { font-family: var(--font-heading--family, 'Space Grotesk'), sans-serif; letter-spacing: -0.02em; }
+.vz-logo { display: inline-flex; align-items: center; gap: 8px; color: var(--vz-text); }
+.vz-logo__word { font-weight: 700; font-size: 1.25rem; }
+.vz-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 16px; padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+.vz-eyebrow::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--vz-accent); box-shadow: 0 0 12px var(--vz-accent); }
+
+/* ---- The glass surface ---- */
+.lg, .vz-benefits li, .vz-review, .vz-accordion, .vz-specs, .vz-option, .vz-summary, .vz-band, .vz-check, .vz-compare, .vz-eyebrow,
+.volt-ai__card, .shopify-policy__container {
+  position: relative;
+  background: var(--lg-fill) !important;
+  border: 1px solid var(--lg-line) !important;
+  box-shadow: inset 0 1px 0 var(--lg-edge), var(--lg-shadow);
+  -webkit-backdrop-filter: var(--lg-blur);
+  backdrop-filter: var(--lg-blur);
+}
+.vz-accordion, .vz-specs, .vz-check, .vz-compare { padding: 8px 24px 20px; border-radius: var(--vz-radius-xl); }
+.vz-check { margin-top: 24px; }
+.vz-accordion details:last-child { border-bottom: 0; }
+.vz-band { border-radius: var(--vz-radius-xl); }
+
+/* Light that follows the pointer (set by voltzeno-fx.js). */
+.vz-spot::after {
+  content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s;
+  background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), rgb(255 255 255 / 18%), transparent 65%);
+}
+.vz-spot:hover::after { opacity: 1; }
+
+/* ---- Cards and product media ---- */
+.vz-tile { position: relative; padding: 10px 10px 16px; border-radius: 26px; background: var(--lg-fill); border: 1px solid var(--lg-line);
+  box-shadow: inset 0 1px 0 var(--lg-edge), var(--lg-shadow); transition: transform .35s cubic-bezier(.2, .8, .2, 1), box-shadow .35s; }
+.vz-tile:hover { transform: translateY(-6px); }
+.vz-tile > span:not(.vz-media) { padding-inline: 8px; }
+.vz-media, .card-gallery, product-media-gallery-component .product-media-container, .product-card__image-container {
+  background: radial-gradient(65% 55% at 50% 42%, rgb(160 184 255 / 38%), rgb(160 184 255 / 6%) 70%, transparent) !important;
+  border-radius: 20px; overflow: hidden;
+}
+.vz-media img { object-fit: contain; padding: 6%; filter: drop-shadow(0 18px 22px rgb(0 0 0 / 35%)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.vz-tile:hover .vz-media img, .vz-option:hover .vz-media img { transform: scale(1.07) rotate(-1.5deg); }
+product-media-gallery-component .product-media-container img, .product-card img, .collection-card img { filter: drop-shadow(0 18px 24px rgb(0 0 0 / 32%)); }
+.product-card, .collection-card { border-radius: 24px; padding: 8px; background: var(--lg-fill); border: 1px solid var(--lg-line); box-shadow: inset 0 1px 0 var(--lg-edge); }
+.product-card__content { padding-inline: 4px; }
+
+/* ---- Header, drawers, buttons ---- */
+#header-component .header__row--top { background: var(--lg-fill) !important; border: 1px solid var(--lg-line); box-shadow: inset 0 1px 0 var(--lg-edge), var(--lg-shadow);
+  -webkit-backdrop-filter: blur(22px) saturate(180%); backdrop-filter: blur(22px) saturate(180%); }
+.theme-drawer__dialog, .volt-ai__panel { background: color-mix(in srgb, var(--vz-glass) 78%, transparent) !important;
+  -webkit-backdrop-filter: blur(30px) saturate(180%); backdrop-filter: blur(30px) saturate(180%); box-shadow: inset 1px 1px 0 var(--lg-edge), var(--lg-shadow); }
+.button:not(.button-unstyled) { position: relative; overflow: hidden; transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s; }
+.button:not(.button-unstyled):hover { transform: translateY(-1px); }
+.button:not(.button-unstyled):active { transform: scale(.97); }
+.add-to-cart-button, .cart__checkout-button, a.button:not(.button-secondary), .vz-band .button, [data-vz-bundle-add] { box-shadow: inset 0 1px 0 rgb(255 255 255 / 55%), 0 10px 30px rgb(176 235 43 / 28%); }
+/* One primary action: "Buy it now" steps back to glass. */
+.shopify-payment-button__button--unbranded { background: var(--lg-fill) !important; color: var(--vz-text) !important; border: 1px solid var(--vz-border-strong) !important; }
+
+/* ---- Home ---- */
+.vz-hero { position: relative; isolation: isolate; min-height: min(78vh, 720px); }
+.vz-hero__canvas { position: absolute; inset: -40px calc(50% - 50vw); width: 100vw; max-width: none; height: calc(100% + 80px); z-index: -1; opacity: 0; transition: opacity 1.2s;
+  -webkit-mask-image: radial-gradient(40% 60% at 74% 50%, #000 40%, rgb(0 0 0 / 10%) 100%); mask-image: radial-gradient(40% 60% at 74% 50%, #000 40%, rgb(0 0 0 / 10%) 100%); }
+.vz-hero__canvas.is-live { opacity: 1; }
+.shopify-section:has(.vz-hero) { overflow-x: clip; } /* 100vw includes the scrollbar */
+.vz-hero__title { font-size: clamp(44px, 7.4vw, 92px); line-height: .98; letter-spacing: -0.045em; }
+.vz-hero__title em { font-style: normal; background: linear-gradient(100deg, var(--vz-text) 10%, #7ea2ff 55%, #b9ef3a); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.vz-stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; list-style: none; }
+.vz-stats li { padding: 10px 16px; border-radius: 18px; font-size: 13px; }
+.vz-stats strong { display: block; font-size: 22px; }
+.vz-stage { position: relative; width: 100%; max-width: 580px; aspect-ratio: 1; justify-self: end; border-radius: 40px; display: grid; place-items: center; }
+.vz-stage::before { content: ''; position: absolute; inset: auto 14% 7%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgb(126 162 255 / 55%), transparent); }
+.vz-stage img { position: relative; width: 82%; height: 82%; object-fit: contain; filter: drop-shadow(0 30px 40px rgb(0 0 0 / 45%)); animation: lg-float 7s ease-in-out infinite alternate; transition: opacity .6s; }
+.vz-stage model-viewer { position: absolute; inset: 0; width: 100%; height: 100%; --poster-color: transparent; background: transparent; opacity: 0; transition: opacity .8s; }
+.vz-stage.is-3d model-viewer { opacity: 1; }
+.vz-stage.is-3d img { opacity: 0; }
+.vz-stage__hint { position: absolute; bottom: 16px; font-size: 13px; padding: 6px 14px; border-radius: 999px; }
+@keyframes lg-float { from { transform: translateY(8px); } to { transform: translateY(-12px); } }
+
+.vz-story { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); list-style: none; margin: 0; padding: 0; }
+.vz-story li { padding: 28px; border-radius: var(--vz-radius-xl); }
+.vz-story .vz-icon { width: 34px; height: 34px; margin-bottom: 16px; color: var(--vz-text); }
+.vz-story h3 { margin: 0 0 8px; }
+.vz-story p { margin: 0; }
+.vz-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(240px, 28%); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 4px 24px; margin: 0; list-style: none; }
+.vz-rail li { position: relative; scroll-snap-align: start; }
+.vz-3d-tag { position: absolute; top: 20px; right: 20px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; background: var(--vz-accent); color: var(--vz-on-accent); z-index: 1; }
+
+/* ---- Motion ---- */
+@supports (animation-timeline: view()) {
+  main .vz-block, main .vz-grid > li, main .vz-story > li, main .vz-reviews > li, main .vz-benefits > li {
+    animation: lg-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%;
+  }
+}
+@keyframes lg-rise { from { opacity: 0; translate: 0 34px; scale: .97; } }
+.volt-ai__panel:not([hidden]) { animation: lg-pop .35s cubic-bezier(.2, .9, .25, 1.1); transform-origin: bottom right; }
+@keyframes lg-pop { from { opacity: 0; transform: translateY(16px) scale(.94); } }
+.volt-ai__bubble, .volt-ai__card { animation: lg-pop .3s ease both; }
+.vz-accordion details[open] > :not(summary) { animation: lg-open .3s ease; }
+@keyframes lg-open { from { opacity: 0; translate: 0 -6px; } }
+
+/* ---- Fallbacks: no blur support, reduced transparency, reduced motion ---- */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .lg, .vz-accordion, .vz-specs, .vz-check, .vz-compare, .vz-summary, #header-component .header__row--top, .theme-drawer__dialog, .volt-ai__panel { background: var(--lg-fill-strong) !important; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .lg, .vz-benefits li, .vz-review, .vz-accordion, .vz-specs, .vz-check, .vz-compare, .vz-option, .vz-summary, .vz-band, .vz-tile, .product-card, .collection-card,
+  #header-component .header__row--top, .theme-drawer__dialog, .volt-ai__panel, .volt-ai__card { background: var(--vz-surface-raised) !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  body::before, .vz-hero__canvas { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, .vz-stage img, .volt-ai__panel, .volt-ai__bubble, .volt-ai__card, main .vz-block, main .vz-grid > li, main .vz-story > li, main .vz-reviews > li, main .vz-benefits > li { animation: none !important; }
+  .vz-tile:hover, .vz-tile:hover .vz-media img { transform: none; }
+}
+/* Phones: less blur work per frame. */
+@media (max-width: 749px) {
+  :root { --lg-blur: blur(10px) saturate(140%); }
+  body::before { animation: none; }
+  .vz-stage { justify-self: center; max-width: 440px; }
+  .vz-hero { min-height: 0; }
+  .vz-rail { grid-auto-columns: 72%; }
+}
+
+@media (max-width: 749px) { .vz-hero__canvas { -webkit-mask-image: linear-gradient(rgb(0 0 0 / 15%), rgb(0 0 0 / 15%) 45%, #000 75%, transparent); mask-image: linear-gradient(rgb(0 0 0 / 15%), rgb(0 0 0 / 15%) 45%, #000 75%, transparent); } }
+/* The country switcher inherited a boxed look from the button rules. */
+.dropdown-localization__button, localization-form-component button { background: transparent !important; box-shadow: none !important; }
+
+/* Navigation text must stay readable over anything that scrolls under it. */
+#header-component .header__row--top { background: color-mix(in srgb, var(--vz-glass) 68%, transparent) !important; }
+.vz-rail { scrollbar-width: thin; scrollbar-color: var(--vz-border-strong) transparent; }
+
+/* ---- Dark mode: Horizon computes some colours once from the light palette, so they are recomputed here ---- */
+@media (prefers-color-scheme: dark) {
+  :root:root, :root:root [class*="color-"] {
+    --color-foreground-muted: rgb(244 246 250 / 78%);
+    --color-foreground-subdued: rgb(244 246 250 / 86%);
+    --input-disabled-background-color: rgb(244 246 250 / 10%);
+    --input-disabled-border-color: rgb(244 246 250 / 15%);
+    --input-disabled-text-color: rgb(244 246 250 / 55%);
+    --color-input-background: var(--vz-surface-raised);
+    --color-input-text: var(--vz-text);
+    --color-input-text-rgb: 244 246 250;
+    --color-input-border: var(--vz-border-strong);
+    --color-variant-background: var(--vz-surface-raised);
+    --color-variant-text: var(--vz-text);
+    --color-variant-text-rgb: 244 246 250;
+    --color-variant-border: var(--vz-border-strong);
+    --color-variant-hover-background: #262c39;
+    --color-variant-hover-text: var(--vz-text);
+    --color-variant-hover-border: var(--vz-text-muted);
+    --color-selected-variant-background: var(--vz-solid);
+    --color-selected-variant-text: var(--vz-on-solid);
+    --color-selected-variant-text-rgb: 11 13 18;
+    --color-selected-variant-border: var(--vz-solid);
+    --color-selected-variant-hover-background: var(--vz-solid-hover);
+    --color-selected-variant-hover-text: var(--vz-on-solid);
+    --color-secondary-button-hover-background: #262c39;
+    --color-secondary-button-hover-text: var(--vz-text);
+    --color-secondary-button-hover-border: var(--vz-text-muted);
+  }
+  /* Floating panels need a solid-enough surface of their own. */
+  :root:root .color-custom-popover, :root:root .facets__panel-content, :root:root .dropdown-localization__list, :root:root .predictive-search-form__content {
+    background-color: #161a24; color: var(--vz-text);
+  }
+}
+
+/* ---- Footer ---- */
+.email-signup__input-group { border-color: var(--vz-border-strong) !important; background: var(--vz-surface-raised) !important; overflow: hidden; }
+.email-signup__input-group .email-signup__input { background: transparent !important; color: var(--vz-text) !important; }
+.email-signup__input-group:focus-within { outline: 3px solid var(--vz-focus); outline-offset: 2px; }
+.shopify-section-group-footer-group :is(h2, h3, h4, h5, .menu__heading) { font-size: 1.25rem !important; line-height: 1.3; }
+@media (min-width: 750px) and (max-width: 1099px) {
+  .shopify-section-group-footer-group .footer-content { grid-template-columns: 1fr 1fr !important; }
+}
+.checkbox__label .icon-checkmark { border: 1.5px solid var(--vz-border-strong); border-radius: 5px; }
+
+/* ---- Product gallery ---- */
+.product-media-gallery__media-grid .product-media-container, media-gallery .product-media-container, .product-information__media .product-media-container,
+.product-information__media product-model, .product-information__media img { border-radius: var(--vz-radius-lg) !important; }
+.product-information__media .product-media-container { border: 1px solid var(--lg-line); box-shadow: inset 0 1px 0 var(--lg-edge);
+  background: radial-gradient(65% 55% at 50% 45%, rgb(160 184 255 / 30%), rgb(160 184 255 / 5%) 70%, transparent) !important; overflow: hidden; }
+.product-information__media model-viewer { --poster-color: transparent; }
+.vz-info .vz-benefits { margin-bottom: 24px; }
+
+/* Product badges keep their own colours in dark mode. */
+:root:root .color-custom-badge-sale { --color-background: #c8ff3d; --color-foreground: #0b0d12; --color: #0b0d12; background: #c8ff3d !important; color: #0b0d12 !important; }
+:root:root .color-custom-badge-sold-out { --color-background: #f4f6fa; --color-foreground: #0b0d12; --color: #0b0d12; background: #f4f6fa !important; color: #0b0d12 !important; }
+
+/* ---- Policies ---- */
+.shopify-policy__container { margin-block: 40px !important; padding: 32px clamp(20px, 4vw, 48px) !important; border-radius: var(--vz-radius-xl); }
+.shopify-policy__body p:empty, .shopify-policy__body br + br { display: none; }
+.shopify-policy__body p { margin-block: 0 12px; }
+
+/* ---- Cart page: the summary grows with the shipping bar and add-ons, so the section must grow with it ---- */
+.cart-page__summary { align-self: start; }
+.cart-page__summary .cart-summary { grid-template-rows: auto auto !important; height: auto !important; }
+.cart-page__summary .cart-summary__inner { grid-row: auto !important; padding: 20px; border-radius: var(--vz-radius-xl); background: var(--lg-fill); border: 1px solid var(--lg-line); box-shadow: inset 0 1px 0 var(--lg-edge); }
+
+/* Cards with several photos wrap them in a slideshow that painted its own dark square. */
+.product-card slideshow-container, .product-card slideshow-slide { background: transparent !important; }
+
+/* ---- Phones ---- */
+@media (max-width: 749px) {
+  .product-grid-container .product-grid { padding-inline: 12px !important; column-gap: 10px !important; }
+  .vz-hero__canvas { inset: -20px auto auto 50%; transform: translateX(-50%); width: 100vw; height: calc(100% + 40px); }
+  .vz-hero__title em { display: block; }
+}
+
+.sorting-filter__select { background: var(--vz-surface-raised) !important; border: 1px solid var(--vz-border-strong) !important; border-radius: 999px; padding: 8px 14px !important; }
+
+/* Phones: the product is the first thing on screen, not below the fold. */
+@media (max-width: 749px) {
+  .vz-hero { padding-top: 8px; gap: 8px; }
+  .vz-hero .vz-stage { order: -1; max-width: min(300px, 78vw); }
+  .vz-stats li { flex: 1 1 28%; padding: 8px 10px; }
+  .vz-stats strong { font-size: 17px; }
+}
+
+/* The 3D viewer paints itself white; on the glass gallery it stays see-through. */
+product-model model-viewer, .shopify-model-viewer-ui model-viewer { background-color: transparent !important; }
+product-model .shopify-model-viewer-ui { --accent-color: #f4f6fa; background: radial-gradient(70% 60% at 50% 45%, rgb(160 184 255 / 26%), transparent 75%); }
+product-model .shopify-model-viewer-ui__controls-area, product-model .shopify-model-viewer-ui__button { background: #161a24 !important; color: #f4f6fa !important; border-color: #6b7385 !important; }
+product-model .shopify-model-viewer-ui__button--poster { background: transparent !important; }
+product-model .shopify-model-viewer-ui__button svg { fill: currentColor; }
+
+/* Tablets: the gallery was squeezed into 130px thumbnails. */
+@media (min-width: 750px) and (max-width: 1099px) {
+  .product-information__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; column-gap: 24px; }
+  .product-information__media .media-gallery__grid { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+/* Password page logo kept the light-theme ink. */
+.logo-block, .logo-block jumbo-text, .logo-block .jumbo-text-line { color: var(--vz-text) !important; }

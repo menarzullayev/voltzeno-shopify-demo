@@ -1,0 +1,19 @@
+{%- comment -%} One product tile. @param {product} product {%- endcomment -%}
+<a class="vz-tile" href="{{ product.url }}">
+  <span class="vz-media">
+    {%- if product.featured_image -%}
+      {{ product.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 22vw, 45vw', widths: '200, 350, 500, 700', alt: '' }}
+    {%- endif -%}
+    {%- if product.available == false -%}
+      <span class="vz-badge">Sold out</span>
+    {%- elsif product.compare_at_price > product.price -%}
+      <span class="vz-badge vz-badge--sale">Sale</span>
+    {%- endif -%}
+  </span>
+  <span class="vz-tile__name">{{ product.title | escape }}</span>
+  <span class="vz-muted">{{ product.type | escape }}</span>
+  <span class="vz-price">
+    {{ product.price | money }}
+    {%- if product.compare_at_price > product.price %} <s class="vz-muted">{{ product.compare_at_price | money }}</s>{% endif -%}
+  </span>
+</a>

@@ -1,0 +1,31 @@
+<div class="vz-wrap vz-block">
+  <h2>{{ section.settings.heading | escape }}</h2>
+  <ul class="vz-story">
+    {%- for block in section.blocks -%}
+      <li class="lg" {{ block.shopify_attributes }}>
+        {% render 'vz-icon', name: block.settings.icon %}
+        <h3>{{ block.settings.title | escape }}</h3>
+        <p class="vz-muted">{{ block.settings.text | escape }}</p>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Voltzeno reasons",
+  "settings": [{ "type": "text", "id": "heading", "label": "Heading", "default": "Made to be easy to choose" }],
+  "blocks": [
+    {
+      "type": "reason",
+      "name": "Reason",
+      "settings": [
+        { "type": "text", "id": "icon", "label": "Icon (bolt, shield, pocket, cable, battery, ports, screen, hold)", "default": "bolt" },
+        { "type": "text", "id": "title", "label": "Title" },
+        { "type": "textarea", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Voltzeno reasons" }]
+}
+{% endschema %}

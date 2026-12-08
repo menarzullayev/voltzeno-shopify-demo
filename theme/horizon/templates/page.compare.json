@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "voltzeno-compare",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

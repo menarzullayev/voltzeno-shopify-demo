@@ -1,0 +1,6 @@
+{%- comment -%} Renders only when a Worker URL is set in Theme settings, so there is never a dead button. {%- endcomment -%}
+{%- if settings.volt_ai_url != blank -%}
+  <div data-volt-ai="{{ settings.volt_ai_url | escape }}"></div>
+  {{ 'volt-ai.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'volt-ai.js' | asset_url }}" defer></script>
+{%- endif -%}

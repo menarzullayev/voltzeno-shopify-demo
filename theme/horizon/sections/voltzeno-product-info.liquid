@@ -1,0 +1,118 @@
+{%- liquid
+  assign mf = product.metafields.voltzeno
+  assign benefits = mf.benefits.value
+  assign features = mf.features.value
+  assign specs = mf.specs.value
+  assign works = mf.works_with.value
+  assign in_box = mf.in_box.value
+  assign faq = mf.faq.value
+  assign reviews = mf.sample_reviews.value
+  assign devices = 'iPhone 15 or newer;iPhone 12-14;Android phone (USB-C);MacBook;Windows laptop (USB-C);iPad or tablet (USB-C);Apple Watch;Wireless earbuds (USB-C or Qi)' | split: ';'
+  assign similar = ''
+  assign picked = 0
+  for other in product.collections.first.products
+    if other.handle != product.handle and other.type == product.type and picked < 2
+      assign similar = similar | append: ',' | append: other.handle
+      assign picked = picked | plus: 1
+    endif
+  endfor
+-%}
+<div class="vz-wrap vz-block vz-info">
+  {%- if benefits != blank -%}
+    <ul class="vz-benefits">
+      {%- for entry in benefits -%}
+        {%- assign parts = entry | split: '|' -%}
+        <li>{% render 'vz-icon', name: parts[0] %}<span>{{ parts[1] | escape }}</span></li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+
+  <div class="vz-columns">
+    <div>
+      {%- if specs != blank -%}
+        <div class="vz-specs">
+        <h2>Specifications</h2>
+        <table class="vz-table">
+          <tbody>
+            {%- for pair in specs -%}
+              <tr><th scope="row">{{ pair[0] | escape }}</th><td>{{ pair[1] | escape }}</td></tr>
+            {%- endfor -%}
+          </tbody>
+        </table>
+        </div>
+      {%- endif -%}
+      {%- if similar != blank -%}
+        <p><a class="vz-link" href="/pages/compare?p={{ product.handle }}{{ similar }}">Compare with similar products</a></p>
+      {%- endif -%}
+
+      {%- if works != blank -%}
+        <div class="vz-check" data-vz-check data-works="{{ works | json | escape }}">
+          <h2><label for="vz-device">Will it work with my device?</label></h2>
+          <select id="vz-device" class="vz-select">
+            <option value="">Choose your device</option>
+            {%- for device in devices -%}
+              <option>{{ device | escape }}</option>
+            {%- endfor -%}
+          </select>
+          <p class="vz-check__result" role="status"></p>
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="vz-accordion">
+      {%- if features != blank -%}
+        <details open>
+          <summary>Features</summary>
+          <ul>{%- for item in features -%}<li>{{ item | escape }}</li>{%- endfor -%}</ul>
+        </details>
+      {%- endif -%}
+      {%- if in_box != blank -%}
+        <details>
+          <summary>What is in the box</summary>
+          <ul>{%- for item in in_box -%}<li>{{ item | escape }}</li>{%- endfor -%}</ul>
+        </details>
+      {%- endif -%}
+      {%- if works != blank -%}
+        <details>
+          <summary>Compatibility</summary>
+          <ul>{%- for item in works -%}<li>{{ item | escape }}</li>{%- endfor -%}</ul>
+        </details>
+      {%- endif -%}
+      <details>
+        <summary>Shipping and returns</summary>
+        <p>United States: standard $8, free on orders of $50 or more, 3 to 5 business days. Express $15, 1 to 2 business days.</p>
+        <p>Uzbekistan: standard $25, 7 to 14 business days.</p>
+        <p>Returns within 30 days of delivery. Demo store: nothing is actually shipped. <a class="vz-link" href="/policies/refund-policy">Return policy</a></p>
+      </details>
+      {%- if faq != blank -%}
+        <details>
+          <summary>Questions and answers</summary>
+          <dl>{%- for item in faq -%}<dt>{{ item.q | escape }}</dt><dd>{{ item.a | escape }}</dd>{%- endfor -%}</dl>
+        </details>
+      {%- endif -%}
+    </div>
+  </div>
+
+  {%- if reviews != blank -%}
+    {%- comment -%} Invented reviews, labelled as such. No rating goes into structured data. {%- endcomment -%}
+    <h2>Sample reviews</h2>
+    <p class="vz-muted">Written for this demo to show the layout. No real buyers.</p>
+    <ul class="vz-reviews">
+      {%- for review in reviews -%}
+        <li class="vz-review">
+          <span class="vz-badge vz-badge--inline">Sample review</span>
+          <span class="vz-stars" role="img" aria-label="{{ review.rating }} out of 5">
+            {%- for i in (1..5) -%}{% if i <= review.rating %}★{% else %}☆{% endif %}{%- endfor -%}
+          </span>
+          <strong>{{ review.title | escape }}</strong>
+          <p>{{ review.body | escape }}</p>
+          <span class="vz-muted">{{ review.name | escape }}</span>
+        </li>
+      {%- endfor -%}
+    </ul>
+  {%- endif -%}
+</div>
+
+{% schema %}
+{ "name": "Voltzeno product info", "settings": [] }
+{% endschema %}

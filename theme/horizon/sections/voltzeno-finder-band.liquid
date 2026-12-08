@@ -1,0 +1,29 @@
+{%- comment -%} Shown only when the chat is configured, so the button always works. {%- endcomment -%}
+{%- if settings.volt_ai_url != blank -%}
+  <div class="vz-wrap vz-block">
+    <div class="vz-band">
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <p class="vz-muted">{{ section.settings.text | escape }}</p>
+      <button type="button" class="button" data-volt-ai-open>{{ section.settings.button | escape }}</button>
+    </div>
+  </div>
+{%- endif -%}
+
+{% stylesheet %}
+  .vz-band { padding: clamp(24px, 5vw, 48px); border-radius: var(--vz-radius-xl); background: var(--vz-surface); }
+  .vz-band h2 { margin: 0 0 12px; }
+  .vz-band p { max-width: 560px; }
+  .vz-band .button { min-height: 48px; margin-top: 8px; }
+  {% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Voltzeno finder band",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Not sure which charger fits?" },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Tell Volt AI your devices and budget. It checks the catalog and explains its pick." },
+    { "type": "text", "id": "button", "label": "Button", "default": "Start the product finder" }
+  ],
+  "presets": [{ "name": "Voltzeno finder band" }]
+}
+{% endschema %}

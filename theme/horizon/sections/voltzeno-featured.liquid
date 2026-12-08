@@ -1,0 +1,19 @@
+<div class="vz-wrap vz-block">
+  <h2>{{ section.settings.heading | escape }}</h2>
+  <ul class="vz-grid">
+    {%- for product in section.settings.products -%}
+      <li>{% render 'vz-tile', product: product %}</li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Voltzeno featured",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Best sellers" },
+    { "type": "product_list", "id": "products", "label": "Products", "limit": 8 }
+  ],
+  "presets": [{ "name": "Voltzeno featured" }]
+}
+{% endschema %}

@@ -1,0 +1,41 @@
+{
+  "sections": {
+    "main": {
+      "type": "voltzeno-bundle",
+      "blocks": {
+        "a": {
+          "type": "step",
+          "settings": {
+            "label": "Charger",
+            "collection": "chargers"
+          }
+        },
+        "b": {
+          "type": "step",
+          "settings": {
+            "label": "Cable",
+            "collection": "cables"
+          }
+        },
+        "c": {
+          "type": "step",
+          "settings": {
+            "label": "Power bank",
+            "collection": "power-banks"
+          }
+        }
+      },
+      "block_order": [
+        "a",
+        "b",
+        "c"
+      ],
+      "settings": {
+        "percent": 10
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
